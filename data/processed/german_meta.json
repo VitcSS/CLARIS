@@ -1,0 +1,1251 @@
+{
+  "feature_names": [
+    "checking_status",
+    "duration",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment",
+    "installment_commitment",
+    "personal_status",
+    "other_parties",
+    "residence_since",
+    "property_magnitude",
+    "age",
+    "other_payment_plans",
+    "housing",
+    "existing_credits",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "semantic_dict": {
+    "checking_status": "Saldo da Conta Corrente Bancária",
+    "duration": "Prazo do Financiamento (meses)",
+    "credit_history": "Histórico Prévio de Pagamento de Crédito",
+    "purpose": "Finalidade do Empréstimo Solicitado",
+    "credit_amount": "Montante Total do Crédito ($)",
+    "savings_status": "Saldo em Poupança e Aplicações",
+    "employment": "Tempo de Permanência no Emprego Atual",
+    "installment_commitment": "Comprometimento da Renda Mensal com Parcelas (%)",
+    "personal_status": "Estado Civil e Sexo do Tomador",
+    "other_parties": "Presença de Co-devedores ou Fiadores",
+    "residence_since": "Tempo de Permanência na Residência Atual (anos)",
+    "property_magnitude": "Patrimônio Imobiliário e Bens Vinculados",
+    "age": "Idade do Solicitante (anos)",
+    "other_payment_plans": "Outros Planos e Parcelamentos em Aberto",
+    "housing": "Tipo de Moradia (Própria, Alugada ou Cedida)",
+    "existing_credits": "Número de Créditos Ativos Nesta Instituição",
+    "job": "Qualificação e Nível do Emprego",
+    "num_dependents": "Número de Dependentes Econômicos Diretos",
+    "own_telephone": "Posse de Linha Telefônica Cadastrada",
+    "foreign_worker": "Condição de Trabalhador Estrangeiro"
+  },
+  "subgroups_val": [
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    }
+  ],
+  "subgroups_test": [
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male div/sep"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male mar/wid"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "male single"
+    },
+    {
+      "personal_status": "female div/dep/mar"
+    },
+    {
+      "personal_status": "male single"
+    }
+  ],
+  "temporal_order": false
+}

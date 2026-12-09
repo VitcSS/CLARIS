@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Algorithmic Recourse Evaluation: CLARIS Centroid ($N=5$) vs. Single-Neighbor CBR ($N=1$).}
+\label{tab:recourse_quality}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{\textbf{Classic CBR ($N=1$)}} & \multicolumn{3}{c}{\textbf{CLARIS Centroid ($N=5$)}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\textbf{Dataset} & \textbf{Val.$\uparrow$} & \textbf{Prox.$\downarrow$} & \textbf{Plaus.$\downarrow$} & \textbf{Val.$\uparrow$} & \textbf{Prox.$\downarrow$} & \textbf{Plaus.$\downarrow$} \\
+\midrule
+HELOC & 1.00 & 4.74 & 0.00 & \textbf{0.89} & \textbf{4.56} & \textbf{0.96} \\
+HEART & 1.00 & 3.68 & 0.00 & \textbf{0.88} & \textbf{3.25} & \textbf{1.08} \\
+ADULT & 1.00 & 1.32 & 0.00 & \textbf{1.00} & \textbf{1.31} & \textbf{0.20} \\
+GERMAN & 1.00 & 5.61 & 0.00 & \textbf{0.79} & \textbf{4.94} & \textbf{1.45} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

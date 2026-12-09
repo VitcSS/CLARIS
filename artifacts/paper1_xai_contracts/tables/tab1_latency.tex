@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{End-to-End Local Computational Latency Decomposition (Mean $\pm$ Std in ms).}
+\label{tab:latency}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrcccc}
+\toprule
+\textbf{Benchmark} & \textbf{$d$} & \textbf{TreeSHAP} & \textbf{FAISS HNSW} & \textbf{Extractor} & \textbf{Total} \\
+\midrule
+HELOC & 23 & $0.16 \pm 0.01$ & $0.01 \pm 0.00$ & $0.04 \pm 0.01$ & \textbf{0.21} \\
+HEART & 11 & $0.17 \pm 0.00$ & $0.01 \pm 0.00$ & $0.04 \pm 0.01$ & \textbf{0.22} \\
+ADULT & 14 & $0.15 \pm 0.01$ & $0.01 \pm 0.00$ & $0.03 \pm 0.01$ & \textbf{0.20} \\
+GERMAN & 20 & $0.16 \pm 0.01$ & $0.01 \pm 0.00$ & $0.04 \pm 0.01$ & \textbf{0.21} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

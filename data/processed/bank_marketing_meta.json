@@ -1,0 +1,33 @@
+{
+  "feature_names": [
+    "age",
+    "job",
+    "marital_status",
+    "education_level",
+    "has_defaulted",
+    "account_balance",
+    "has_housing_loan",
+    "has_personal_loan",
+    "month_of_last_contact",
+    "number_of_calls_in_ad_campaign",
+    "days_since_last_contact_of_previous_campaign",
+    "number_of_calls_before_this_campaign"
+  ],
+  "semantic_dict": {
+    "age": "Idade do Cliente (anos)",
+    "job": "Categoria de Ocupação Profissional",
+    "marital_status": "Marital Status",
+    "education_level": "Education Level",
+    "has_defaulted": "Has Defaulted",
+    "account_balance": "Account Balance",
+    "has_housing_loan": "Has Housing Loan",
+    "has_personal_loan": "Has Personal Loan",
+    "month_of_last_contact": "Month Of Last Contact",
+    "number_of_calls_in_ad_campaign": "Number Of Calls In Ad Campaign",
+    "days_since_last_contact_of_previous_campaign": "Days Since Last Contact Of Previous Campaign",
+    "number_of_calls_before_this_campaign": "Number Of Calls Before This Campaign"
+  },
+  "subgroups_val": null,
+  "subgroups_test": null,
+  "temporal_order": true
+}

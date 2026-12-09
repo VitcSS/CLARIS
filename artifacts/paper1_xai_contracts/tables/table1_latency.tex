@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Local Deterministic Pipeline Latency Decomposition (ms) Across Benchmarks}
+\label{tab:paper1_latency}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Dataset} & \textbf{TreeSHAP (ms)} & \textbf{HNSW Search (ms)} & \textbf{DeltaExtractor (ms)} & \textbf{Total Local (ms)} \\
+\midrule
+HELOC & 0.166 $\pm$ 0.008 & 0.017 $\pm$ 0.059 & 0.037 $\pm$ 0.013 & \textbf{0.221} \\
+Heart Disease & 0.211 $\pm$ 0.004 & 0.013 $\pm$ 0.002 & 0.048 $\pm$ 0.015 & \textbf{0.272} \\
+Adult Census & 0.212 $\pm$ 0.004 & 0.014 $\pm$ 0.002 & 0.041 $\pm$ 0.008 & \textbf{0.268} \\
+German Credit & 0.164 $\pm$ 0.003 & 0.010 $\pm$ 0.001 & 0.041 $\pm$ 0.013 & \textbf{0.214} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

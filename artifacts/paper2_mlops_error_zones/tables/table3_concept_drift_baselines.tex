@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Pure Concept Drift ($P(Y \mid X)$ Inversion with Stationary $P(X)$): Raw Shift Baselines vs. CLARIS Cosine Drop}
+\label{tab:paper2_concept_drift}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Dataset} & \textbf{Raw KS} & \textbf{Raw MMD$^2$} & \textbf{Cosine Before $\to$ After} & \textbf{$\Delta \overline{\cos\theta}$ Drop} \\
+\midrule
+HELOC & 0.0835 & 0.0053 & 0.810 $\to$ 0.444 & \textbf{-0.3658} \\
+Adult Census & 0.0328 & 0.0087 & 0.985 $\to$ 0.811 & \textbf{-0.1738} \\
+Electricity & 0.3760 & 1.3101 & 0.938 $\to$ 0.620 & \textbf{-0.3177} \\
+Bank Marketing & 0.1544 & 0.1060 & 0.965 $\to$ 0.811 & \textbf{-0.1536} \\
+Covertype & 0.0317 & 0.0106 & 0.904 $\to$ 0.563 & \textbf{-0.3411} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

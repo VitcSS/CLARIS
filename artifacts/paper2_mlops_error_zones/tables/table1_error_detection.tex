@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+\centering
+\caption{Low-Performance Zone Detection (AUROC $\uparrow$) and Residual Error at 80\% Coverage ($\downarrow$)}
+\label{tab:paper2_error_detection}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{\textbf{CLARIS ($\mathcal{S}_{\text{conf}}$)}} & \multicolumn{2}{c}{\textbf{Raw Space $k$-NN}} & \multicolumn{2}{c}{\textbf{Max Softmax}} & \multicolumn{2}{c}{\textbf{Pred. Entropy}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+\textbf{Dataset} & \textbf{AUROC} & \textbf{Risk@80\%} & \textbf{AUROC} & \textbf{Risk@80\%} & \textbf{AUROC} & \textbf{Risk@80\%} & \textbf{AUROC} & \textbf{Risk@80\%} \\
+\midrule
+HELOC & \textbf{0.6200} & \textbf{20.64\%} & 0.6167 & 22.74\% & 0.6753 & 20.00\% & 0.6753 & 20.00\% \\
+Adult Census & \textbf{0.7176} & \textbf{15.31\%} & 0.6740 & 16.15\% & 0.7995 & 12.81\% & 0.7995 & 12.81\% \\
+Electricity & \textbf{0.6708} & \textbf{30.94\%} & 0.6377 & 37.75\% & 0.6322 & 35.00\% & 0.6322 & 35.00\% \\
+Bank Marketing & \textbf{0.5123} & \textbf{5.31\%} & 0.4879 & 5.28\% & 0.5288 & 4.69\% & 0.5288 & 4.69\% \\
+Covertype & \textbf{0.7496} & \textbf{15.00\%} & 0.6941 & 16.80\% & 0.7628 & 15.31\% & 0.7628 & 15.31\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

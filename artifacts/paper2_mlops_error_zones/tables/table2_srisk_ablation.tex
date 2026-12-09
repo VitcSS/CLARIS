@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Ablation Study of Topological Risk Score ($S_{\text{risk}}$) Components (AUROC)}
+\label{tab:paper2_ablation}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Dataset} & \textbf{$E_{k,w}$ Only} & \textbf{$E_{k,w} + H(y)$} & \textbf{Full $S_{\text{risk}}$ ($+\tilde{d}_E$)} \\
+\midrule
+HELOC & 0.6019 & 0.6163 & \textbf{0.6200} \\
+Adult Census & 0.6933 & 0.7303 & \textbf{0.7176} \\
+Electricity & 0.6927 & 0.6585 & \textbf{0.6708} \\
+Bank Marketing & 0.5044 & 0.5016 & \textbf{0.5123} \\
+Covertype & 0.7491 & 0.7545 & \textbf{0.7496} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

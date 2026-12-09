@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Counterfactual Recourse Quality: Classic CBR ($N=1$) vs. CLARIS Margin-Weighted Centroid ($N=5$)}
+\label{tab:paper1_counterfactuals}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Classic CBR ($N=1$)}} & \multicolumn{3}{c}{\textbf{CLARIS Centroid ($N=5$)}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\textbf{Dataset} & \textbf{Validity} & \textbf{Prox. ($L_2$)} & \textbf{Plaus.} & \textbf{Validity} & \textbf{Prox. ($L_2$)} & \textbf{Plaus.} \\
+\midrule
+HELOC & 100.0\% & 4.743 & 0.000 & 100.0\% & 4.583 & 0.564 \\
+Heart Disease & 100.0\% & 3.680 & 0.000 & 100.0\% & 3.302 & 0.899 \\
+Adult Census & 100.0\% & 1.316 & 0.000 & 100.0\% & 1.479 & 0.164 \\
+German Credit & 100.0\% & 5.614 & 0.000 & 100.0\% & 5.132 & 1.057 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

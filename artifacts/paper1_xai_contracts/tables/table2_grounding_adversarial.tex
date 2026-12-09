@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Contract Determinism ($N=100$) and Real LLM Grounding \& Adversarial Audit ($N_{\text{LLM}}$)}
+\label{tab:paper1_grounding}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Dataset} & \textbf{Schema ($N$)} & \textbf{Schema Det.} & \textbf{LLM ($N_{\text{LLM}}$)} & \textbf{Std. Fidelity} & \textbf{Adv. Preservation} \\
+\midrule
+HELOC & 100 & 100.0\% & 10 & 40.0\% & 40.0\% \\
+Heart Disease & 100 & 100.0\% & 10 & 20.0\% & 20.0\% \\
+Adult Census & 100 & 100.0\% & 10 & 50.0\% & 40.0\% \\
+German Credit & 100 & 100.0\% & 10 & 20.0\% & 40.0\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

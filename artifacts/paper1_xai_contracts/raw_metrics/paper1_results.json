@@ -1,0 +1,170 @@
+{
+  "heloc": {
+    "n_features": 23,
+    "model_metrics": {
+      "val_accuracy": 0.7323,
+      "val_auroc": 0.8009,
+      "test_accuracy": 0.718,
+      "test_auroc": 0.7832
+    },
+    "latency": {
+      "shap_mean_ms": 0.166,
+      "shap_std_ms": 0.008,
+      "hnsw_mean_ms": 0.017,
+      "hnsw_std_ms": 0.059,
+      "extractor_mean_ms": 0.037,
+      "extractor_std_ms": 0.013,
+      "total_mean_ms": 0.221
+    },
+    "counterfactual_quality": {
+      "Classic_CBR_N1": {
+        "validity": 1.0,
+        "proximity_l2": 4.7429,
+        "plausibility_dist": 0.0
+      },
+      "CLARIS_Centroid_N5": {
+        "validity": 1.0,
+        "proximity_l2": 4.5826,
+        "plausibility_dist": 0.5635
+      }
+    },
+    "latent_vs_raw_purity": {
+      "shap_space_purity": 0.7551,
+      "raw_space_purity": 0.6775,
+      "purity_gain": 0.0776
+    },
+    "grounding_audit": {
+      "audited_samples": 100,
+      "llm_audited_samples": 10,
+      "schema_determinism": 1.0,
+      "standard_contract_fidelity": 0.4,
+      "adversarial_mutation_preservation": 0.4
+    }
+  },
+  "heart": {
+    "n_features": 11,
+    "model_metrics": {
+      "val_accuracy": 0.8866,
+      "val_auroc": 0.95,
+      "test_accuracy": 0.8866,
+      "test_auroc": 0.9424
+    },
+    "latency": {
+      "shap_mean_ms": 0.211,
+      "shap_std_ms": 0.004,
+      "hnsw_mean_ms": 0.013,
+      "hnsw_std_ms": 0.002,
+      "extractor_mean_ms": 0.048,
+      "extractor_std_ms": 0.015,
+      "total_mean_ms": 0.272
+    },
+    "counterfactual_quality": {
+      "Classic_CBR_N1": {
+        "validity": 1.0,
+        "proximity_l2": 3.6799,
+        "plausibility_dist": 0.0
+      },
+      "CLARIS_Centroid_N5": {
+        "validity": 1.0,
+        "proximity_l2": 3.3019,
+        "plausibility_dist": 0.8989
+      }
+    },
+    "latent_vs_raw_purity": {
+      "shap_space_purity": 0.8025,
+      "raw_space_purity": 0.77,
+      "purity_gain": 0.0325
+    },
+    "grounding_audit": {
+      "audited_samples": 100,
+      "llm_audited_samples": 10,
+      "schema_determinism": 1.0,
+      "standard_contract_fidelity": 0.2,
+      "adversarial_mutation_preservation": 0.2
+    }
+  },
+  "adult": {
+    "n_features": 14,
+    "model_metrics": {
+      "val_accuracy": 0.838,
+      "val_auroc": 0.8643,
+      "test_accuracy": 0.8422,
+      "test_auroc": 0.8735
+    },
+    "latency": {
+      "shap_mean_ms": 0.212,
+      "shap_std_ms": 0.004,
+      "hnsw_mean_ms": 0.014,
+      "hnsw_std_ms": 0.002,
+      "extractor_mean_ms": 0.041,
+      "extractor_std_ms": 0.008,
+      "total_mean_ms": 0.268
+    },
+    "counterfactual_quality": {
+      "Classic_CBR_N1": {
+        "validity": 1.0,
+        "proximity_l2": 1.3161,
+        "plausibility_dist": 0.0
+      },
+      "CLARIS_Centroid_N5": {
+        "validity": 1.0,
+        "proximity_l2": 1.4789,
+        "plausibility_dist": 0.1635
+      }
+    },
+    "latent_vs_raw_purity": {
+      "shap_space_purity": 0.8063,
+      "raw_space_purity": 0.6925,
+      "purity_gain": 0.1138
+    },
+    "grounding_audit": {
+      "audited_samples": 100,
+      "llm_audited_samples": 10,
+      "schema_determinism": 1.0,
+      "standard_contract_fidelity": 0.5,
+      "adversarial_mutation_preservation": 0.4
+    }
+  },
+  "german": {
+    "n_features": 20,
+    "model_metrics": {
+      "val_accuracy": 0.77,
+      "val_auroc": 0.8075,
+      "test_accuracy": 0.76,
+      "test_auroc": 0.7656
+    },
+    "latency": {
+      "shap_mean_ms": 0.164,
+      "shap_std_ms": 0.003,
+      "hnsw_mean_ms": 0.01,
+      "hnsw_std_ms": 0.001,
+      "extractor_mean_ms": 0.041,
+      "extractor_std_ms": 0.013,
+      "total_mean_ms": 0.214
+    },
+    "counterfactual_quality": {
+      "Classic_CBR_N1": {
+        "validity": 1.0,
+        "proximity_l2": 5.6137,
+        "plausibility_dist": 0.0
+      },
+      "CLARIS_Centroid_N5": {
+        "validity": 1.0,
+        "proximity_l2": 5.1322,
+        "plausibility_dist": 1.0569
+      }
+    },
+    "latent_vs_raw_purity": {
+      "shap_space_purity": 0.718,
+      "raw_space_purity": 0.6538,
+      "purity_gain": 0.0642
+    },
+    "grounding_audit": {
+      "audited_samples": 100,
+      "llm_audited_samples": 10,
+      "schema_determinism": 1.0,
+      "standard_contract_fidelity": 0.2,
+      "adversarial_mutation_preservation": 0.4
+    }
+  }
+}

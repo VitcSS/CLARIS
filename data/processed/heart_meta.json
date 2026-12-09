@@ -1,0 +1,31 @@
+{
+  "feature_names": [
+    "age",
+    "sex",
+    "chest_pain_type",
+    "resting_bp_s",
+    "cholesterol",
+    "fasting_blood_sugar",
+    "resting_ecg",
+    "max_heart_rate",
+    "exercise_angina",
+    "oldpeak",
+    "ST_slope"
+  ],
+  "semantic_dict": {
+    "age": "Idade do Paciente (anos)",
+    "sex": "Sexo Biológico (1=Masc, 0=Fem)",
+    "chest_pain_type": "Tipo de Dor Torácica (Escala Anginosa 1 a 4)",
+    "resting_bp_s": "Resting Bp S",
+    "cholesterol": "Colesterol Sérico Total (mg/dl)",
+    "fasting_blood_sugar": "Glicemia de Jejum > 120 mg/dl (1=Sim, 0=Não)",
+    "resting_ecg": "Resting Ecg",
+    "max_heart_rate": "Max Heart Rate",
+    "exercise_angina": "Exercise Angina",
+    "oldpeak": "Depressão do Segmento ST Induzida por Exercício (mm)",
+    "ST_slope": "St Slope"
+  },
+  "subgroups_val": null,
+  "subgroups_test": null,
+  "temporal_order": false
+}

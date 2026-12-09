@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Neighborhood Label Purity ($k=8$): Attribution Space ($\mathcal{S}_{\text{conf}}$) vs. Raw Feature Space ($\mathcal{X}$).}
+\label{tab:space_purity}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Benchmark} & \textbf{Raw Space ($\mathcal{X}$)} & \textbf{CLARIS SHAP Space ($\mathcal{S}_{\text{conf}}$)} & \textbf{Gain} \\
+\midrule
+HELOC & 0.677 & \textbf{0.755} & +0.078 \\
+HEART & 0.770 & \textbf{0.802} & +0.033 \\
+ADULT & 0.693 & \textbf{0.806} & +0.114 \\
+GERMAN & 0.654 & \textbf{0.718} & +0.064 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

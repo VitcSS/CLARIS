@@ -1,0 +1,25 @@
+{
+  "feature_names": [
+    "date",
+    "day",
+    "period",
+    "nswprice",
+    "nswdemand",
+    "vicprice",
+    "vicdemand",
+    "transfer"
+  ],
+  "semantic_dict": {
+    "date": "Data Normalizada do Registro",
+    "day": "Dia da Semana (1 a 7)",
+    "period": "Período do Dia (Intervalos de 30 min)",
+    "nswprice": "Preço da Energia em New South Wales ($/MWh)",
+    "nswdemand": "Demanda de Energia em New South Wales (MW)",
+    "vicprice": "Preço da Energia em Victoria ($/MWh)",
+    "vicdemand": "Demanda de Energia em Victoria (MW)",
+    "transfer": "Transferência Programada de Energia entre Estados"
+  },
+  "subgroups_val": null,
+  "subgroups_test": null,
+  "temporal_order": true
+}
